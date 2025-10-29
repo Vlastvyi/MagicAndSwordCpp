@@ -1,0 +1,16 @@
+# Build directories
+build/
+Debug/
+Release/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# OS junk
+Thumbs.db
+.DS_Store
